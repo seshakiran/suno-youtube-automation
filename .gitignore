@@ -1,0 +1,15 @@
+node_modules/
+dist/
+output/
+downloads/
+*.log
+.env
+.DS_Store
+*.mp3
+*.wav
+*.flac
+*.mp4
+*.png
+*.jpg
+credentials.json
+token.json

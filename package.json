@@ -1,0 +1,30 @@
+{
+  "name": "suno-youtube-automation",
+  "description": "Automate Suno downloads and YouTube uploads",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "download": "tsx src/suno/download.ts",
+    "merge": "tsx src/video/merge.ts",
+    "thumbnail": "tsx src/thumbnail/generate.ts",
+    "upload": "tsx src/youtube/upload.ts",
+    "run": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "playwright": "^1.42.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "googleapis": "^131.0.0",
+    "openai": "^4.47.0",
+    "sharp": "^0.33.2",
+    "canvas": "^2.11.2",
+    "glob": "^10.3.12"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/fluent-ffmpeg": "^2.1.24",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@10.28.1+sha512.7d7dbbca9e99447b7c3bf7a73286afaaf6be99251eb9498baefa7d406892f67b879adb3a1d7e687fc4ccc1a388c7175fbaae567a26ab44d1067b54fcb0d6a316"
+}
